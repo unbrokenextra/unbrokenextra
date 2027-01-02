@@ -1,39 +1,34 @@
 <div align="center">
 
-# Ex · ExtraDev
+<img width="736" height="414" alt="trollface" src="https://github.com/user-attachments/assets/858f7b79-cc76-436c-8bdf-4e2445eb1418" />
 
-**Делаю терминальные утилиты, десктопные приложения, ботов и сайты.**<br>
-<sub>I build terminal tools, desktop apps, bots and websites.</sub>
+
+<br><br>
+
+### My skills include
+
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,rust,go,java,kotlin,python,js,ts,php,lua,bash,html,css&perline=8" alt="C, C++, C#, Rust, Go, Java, Kotlin, Python, JavaScript, TypeScript, PHP, Lua, Bash, HTML, CSS"/>
+
+![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=flat-square)
+
+<br>
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,xd,pr,ae,blender,vscode,visualstudio,idea,neovim,git,github,docker,linux,arch,nodejs,react,vite,postman,mysql,nginx,cmake,cloudflare&perline=8" alt="Figma, Photoshop, Illustrator, Adobe XD, Premiere Pro, After Effects, Blender, VS Code, Visual Studio, IntelliJ IDEA, Neovim, Git, GitHub, Docker, Linux, Arch Linux, Node.js, React, Vite, Postman, MySQL, Nginx, CMake, Cloudflare"/>
+
+![Claude](https://img.shields.io/badge/CLAUDE-D97757?style=for-the-badge&logo=claude&logoColor=white)
+
+<br>
+
+### Projects
+
+[**ReCAVA**](https://github.com/TheExtraDev/recava) ・ [**ExtraOsint**](https://github.com/TheExtraDev/ExtraOsint) ・ [**ExtraPlayer**](https://github.com/TheExtraDev/ExtraPlayer) ・ [**Dex Browser**](https://github.com/unbrokenextra/Dex-browser)
+
+<br>
 
 [![Telegram](https://img.shields.io/badge/@segvex-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/segvex)
 [![Канал](https://img.shields.io/badge/Канал-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/dekodevchannel)
 [![ExtraDevs](https://img.shields.io/badge/ExtraDevs-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TheExtraDev)
 
-</div>
-
-## Проекты
-
-| Проект | Что это |
-|---|---|
-| [**ReCAVA**](https://github.com/TheExtraDev/recava) | Аудиовизуализатор для терминала в духе cava |
-| [**ExtraOsint**](https://github.com/TheExtraDev/ExtraOsint) | Доска для OSINT и рабочих цепочек, AppImage под Arch Linux |
-| [**ExtraPlayer**](https://github.com/TheExtraDev/ExtraPlayer) | Медиаплеер |
-| [**Dex Browser**](https://github.com/unbrokenextra/Dex-browser) | Браузер: удобный (не очень) и красивый (чутка) |
-| [**NexChat**](https://dekolabdev.github.io/NexChat/) | Чат-бот со своим сайтом |
-
-## Стек
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
-
-**Инструменты:** VS Code · GitHub · Claude
-
----
-
-<div align="center">
-<sub>ExtraDevs — building things that work.</sub>
 </div>
